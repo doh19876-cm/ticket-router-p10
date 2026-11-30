@@ -1,3 +1,4 @@
+
 # IT Helpdesk Ticket Router (Project 10)
 
 Python version: 3.11
@@ -6,13 +7,35 @@ Run all commands from the root of this repository (the `code` folder of the subm
 
 ## Installation
 
-```bash
-python3.11 -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
+### Windows (Command Prompt)
+
+```bat
+py -3.11 -m venv .venv
+.venv\Scripts\activate.bat
 pip install -r requirements.txt
 ```
 
+### macOS
+
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+### Linux
+
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+On Ubuntu or Debian, install Python first if needed: `sudo apt install python3.11 python3.11-venv`.
+
 ## Run the application
+
+The command is the same on every system:
 
 ```bash
 streamlit run starter/app.py
