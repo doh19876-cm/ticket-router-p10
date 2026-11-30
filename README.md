@@ -7,6 +7,16 @@ Run all commands from the root of this repository (the `code` folder of the subm
 
 ## Installation
 
+### Windows (PowerShell)
+
+```powershell
+py -3.11 -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+If PowerShell blocks the activation script, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once and try again.
+
 ### Windows (Command Prompt)
 
 ```bat
